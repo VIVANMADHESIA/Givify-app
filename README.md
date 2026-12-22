@@ -21,9 +21,9 @@ The project was developed as a final-year B.Tech Computer Science project.
 
 | Component | Technology |
 |---|---|
-| Frontend | Android Application |
-| Backend Communication | RESTful APIs |
-| Database | Microsoft SQL Server (MSSQL) |
+| Frontend | HTML, CSS, JavaScript PHP |
+| Backend Communication | RESTful APIs, node.js |
+| Database | Microsoft SQL Server (MySQL) |
 | Database Management Tool | Azure Data Studio |
 | Architecture | Client-Server Architecture |
 
